@@ -1,0 +1,119 @@
+/* NotFound.css */
+
+.not-found-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: #001f3d;  /* Dark space background */
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  animation: spaceMove 5s ease-in-out infinite;
+  border-radius: 20px;
+}
+
+.astronaut {
+  position: relative;
+  margin-bottom: 20px;
+  margin-top: 20px;
+  animation: floatAstronaut 3s ease-in-out infinite;
+}
+
+.helmet {
+  width: 60px;
+  height: 60px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 auto;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.body {
+  width: 40px;
+  height: 60px;
+  background-color: #ffffff;
+  margin: 10px auto;
+  border-radius: 10px;
+}
+
+.legs {
+  width: 60px;
+  height: 20px;
+  background-color: #ffffff;
+  margin: 0 auto;
+  border-radius: 5px;
+  position: relative;
+  top: 10px;
+}
+
+.stars {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('https://www.transparenttextures.com/patterns/black-diamond.png');
+  opacity: 0.2;
+  animation: starTwinkle 1.5s infinite;
+}
+
+.message {
+  font-size: 24px;
+  color: #d3ea53;
+  margin: 20px;
+  animation: fadeIn 3s ease-in-out;
+}
+
+@keyframes floatAstronaut {
+  0% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(30px) translateY(-20px);
+  }
+  50% {
+    transform: translateX(-30px) translateY(20px);
+  }
+  75% {
+    transform: translateX(20px) translateY(-10px);
+  }
+  100% {
+    transform: translateX(0) translateY(0);
+  }
+}
+
+@keyframes spaceMove {
+  0% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes starTwinkle {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
